@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="optionsTitle">SNS Blacklist Options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-left">
+      <button id="menuToggle" class="icon-btn" title="Toggle Menu">
+        <span class="material-icons">menu</span>
+      </button>
+      <img src="../icons/icon128.png" alt="Logo" class="logo">
+      <span class="header-title" data-i18n="extName">SNS Blacklist</span>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <nav class="sidebar-nav">
+        <button class="nav-item active" data-page="youtube" data-i18n="youtubeBlacklist">
+          YouTube黑名单
+        </button>
+        <button class="nav-item" data-page="twitter" data-i18n="twitterBlacklist">
+          Twitter黑名单
+        </button>
+        <!-- Bilibili and Weibo removed -->
+        <button class="nav-item" data-page="remote" data-i18n="remoteBlacklist">
+          远程黑名单
+        </button>
+        <button class="nav-item" data-page="language" data-i18n="language">
+          语言
+        </button>
+        <button class="nav-item" data-page="import-export" data-i18n="importExport">
+          导入导出
+        </button>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+      
+      <!-- YouTube Blacklist Page -->
+      <section class="page active" id="page-youtube">
+        <h2 data-i18n="youtubeBlacklist">YouTube黑名单</h2>
+        <div class="table-container">
+          <table class="data-table" id="youtubeTable">
+            <thead>
+              <tr>
+                <th data-i18n="username">用户名</th>
+                <th data-i18n="userId">用户ID</th>
+                <th data-i18n="actions">操作</th>
+              </tr>
+            </thead>
+            <tbody id="youtubeTableBody"></tbody>
+          </table>
+          <div class="empty-message" id="youtubeEmpty" data-i18n="emptyList">列表为空</div>
+        </div>
+
+        <h3 style="margin-top: 32px;" data-i18n="youtubeWhitelist">YouTube白名单</h3>
+        <div class="table-container">
+          <table class="data-table" id="youtubeWhitelistTable">
+            <thead>
+              <tr>
+                <th data-i18n="username">用户名</th>
+                <th data-i18n="userId">用户ID</th>
+                <th data-i18n="actions">操作</th>
+              </tr>
+            </thead>
+            <tbody id="youtubeWhitelistTableBody"></tbody>
+          </table>
+          <div class="empty-message" id="youtubeWhitelistEmpty" data-i18n="emptyList">列表为空</div>
+        </div>
+      </section>
+
+      <!-- Twitter Blacklist Page -->
+      <section class="page" id="page-twitter">
+        <h2 data-i18n="twitterBlacklist">Twitter黑名单</h2>
+        <div class="table-container">
+          <table class="data-table" id="twitterTable">
+            <thead>
+              <tr>
+                <th data-i18n="username">用户名</th>
+                <th data-i18n="userId">用户ID</th>
+                <th data-i18n="actions">操作</th>
+              </tr>
+            </thead>
+            <tbody id="twitterTableBody"></tbody>
+          </table>
+          <div class="empty-message" id="twitterEmpty" data-i18n="emptyList">列表为空</div>
+        </div>
+
+        <h3 style="margin-top: 32px;" data-i18n="twitterWhitelist">Twitter白名单</h3>
+        <div class="table-container">
+          <table class="data-table" id="twitterWhitelistTable">
+            <thead>
+              <tr>
+                <th data-i18n="username">用户名</th>
+                <th data-i18n="userId">用户ID</th>
+                <th data-i18n="actions">操作</th>
+              </tr>
+            </thead>
+            <tbody id="twitterWhitelistTableBody"></tbody>
+          </table>
+          <div class="empty-message" id="twitterWhitelistEmpty" data-i18n="emptyList">列表为空</div>
+        </div>
+      </section>
+
+      <!-- Bilibili and Weibo pages removed -->
+
+      <!-- Remote Blacklist Page -->
+      <section class="page" id="page-remote">
+        <h2 data-i18n="remoteBlacklist">远程黑名单</h2>
+        <div class="input-group">
+          <input type="text" id="remoteUrlInput" class="text-input" 
+                 data-i18n-placeholder="remoteUrlPlaceholder" 
+                 placeholder="请输入远程JSON文件地址">
+          <button id="addRemoteUrl" class="btn btn-primary" data-i18n="add">添加</button>
+        </div>
+        <div class="table-container">
+          <table class="data-table" id="remoteTable">
+            <thead>
+              <tr>
+                <th>URL</th>
+                <th data-i18n="actions">操作</th>
+              </tr>
+            </thead>
+            <tbody id="remoteTableBody"></tbody>
+          </table>
+          <div class="empty-message" id="remoteEmpty" data-i18n="emptyList">列表为空</div>
+        </div>
+      </section>
+
+      <!-- Language Page -->
+      <section class="page" id="page-language">
+        <h2 data-i18n="language">语言</h2>
+        <div class="form-group">
+          <label for="languageSelect" data-i18n="language">语言</label>
+          <select id="languageSelect" class="select-input">
+            <option value="zh_CN" data-i18n="chinese">中文</option>
+            <option value="en" data-i18n="english">English</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Import/Export Page -->
+      <section class="page" id="page-import-export">
+        <h2 data-i18n="importExport">导入导出</h2>
+        
+        <!-- Export Section -->
+        <div class="section">
+          <h3 data-i18n="exportButton">导出</h3>
+          <div class="checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="exportSiteBlacklist" checked>
+              <span data-i18n="exportSiteBlacklist">导出网站黑名单</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="exportSiteWhitelist" checked>
+              <span data-i18n="exportSiteWhitelist">导出网站白名单</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="exportRemoteList" checked>
+              <span data-i18n="exportRemoteList">导出远程黑名单列表</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="exportSettings" checked>
+              <span data-i18n="exportSettings">导出设置</span>
+            </label>
+          </div>
+          <button id="exportBtn" class="btn btn-primary" data-i18n="exportButton">导出</button>
+        </div>
+
+        <!-- Import Section -->
+        <div class="section">
+          <h3 data-i18n="importButton">导入</h3>
+          <div class="checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="importSiteBlacklist" checked>
+              <span data-i18n="importSiteBlacklist">导入网站黑名单</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="importSiteWhitelist" checked>
+              <span data-i18n="importSiteWhitelist">导入网站白名单</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="importRemoteList" checked>
+              <span data-i18n="importRemoteList">导入远程黑名单列表</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="importSettings" checked>
+              <span data-i18n="importSettings">导入设置</span>
+            </label>
+          </div>
+          <input type="file" id="importFile" accept=".json" style="display: none;">
+          <button id="importBtn" class="btn btn-primary" data-i18n="importButton">导入</button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Edit Modal -->
+  <div class="modal" id="editModal">
+    <div class="modal-content">
+      <h3 data-i18n="edit">修改</h3>
+      <input type="text" id="editInput" class="text-input">
+      <div class="modal-actions">
+        <button id="editCancel" class="btn btn-secondary" data-i18n="hideButton">取消</button>
+        <button id="editSave" class="btn btn-primary" data-i18n="add">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../shared/storage.js"></script>
+  <script src="../shared/i18n.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

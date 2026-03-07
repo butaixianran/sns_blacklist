@@ -1,0 +1,178 @@
+{
+  "extName": {
+    "message": "SNS Blacklist",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Add users you choose on SNS to a blacklist. Posts from blacklisted users will be hidden. Blacklists can be shared and used together.",
+    "description": "Extension description"
+  },
+  "blockButtonTooltip": {
+    "message": "Block this user",
+    "description": "Tooltip for block button"
+  },
+  "unblockButtonTooltip": {
+    "message": "Unblock this user",
+    "description": "Tooltip for unblock button"
+  },
+  "contentBlocked": {
+    "message": "Content blocked",
+    "description": "Message shown when content is blocked"
+  },
+  "showButton": {
+    "message": "Show",
+    "description": "Button to show blocked content"
+  },
+  "hideButton": {
+    "message": "Hide",
+    "description": "Button to hide content"
+  },
+  "optionsTitle": {
+    "message": "SNS Blacklist Options",
+    "description": "Title of options page"
+  },
+  "youtubeBlacklist": {
+    "message": "YouTube Blacklist",
+    "description": "YouTube blacklist menu item"
+  },
+  "twitterBlacklist": {
+    "message": "Twitter Blacklist",
+    "description": "Twitter blacklist menu item"
+  },
+  "bilibiliBlacklist": {
+    "message": "Bilibili Blacklist",
+    "description": "Bilibili blacklist menu item"
+  },
+  "weiboBlacklist": {
+    "message": "Weibo Blacklist",
+    "description": "Weibo blacklist menu item"
+  },
+  "remoteBlacklist": {
+    "message": "Remote Blacklist",
+    "description": "Remote blacklist menu item"
+  },
+  "language": {
+    "message": "Language",
+    "description": "Language menu item"
+  },
+  "importExport": {
+    "message": "Import/Export",
+    "description": "Import/Export menu item"
+  },
+  "username": {
+    "message": "Username",
+    "description": "Table header for username"
+  },
+  "userId": {
+    "message": "User ID",
+    "description": "Table header for user ID"
+  },
+  "actions": {
+    "message": "Actions",
+    "description": "Table header for actions"
+  },
+  "delete": {
+    "message": "Delete",
+    "description": "Delete button text"
+  },
+  "edit": {
+    "message": "Edit",
+    "description": "Edit button text"
+  },
+  "add": {
+    "message": "Add",
+    "description": "Add button text"
+  },
+  "remoteUrlPlaceholder": {
+    "message": "Enter remote JSON file URL",
+    "description": "Placeholder for remote URL input"
+  },
+  "invalidUrl": {
+    "message": "Please enter a valid remote JSON blacklist file URL",
+    "description": "Error message for invalid URL"
+  },
+  "exportSiteBlacklist": {
+    "message": "Export site blacklists",
+    "description": "Export site blacklists checkbox"
+  },
+  "exportRemoteList": {
+    "message": "Export remote blacklist list",
+    "description": "Export remote list checkbox"
+  },
+  "exportSettings": {
+    "message": "Export settings",
+    "description": "Export settings checkbox"
+  },
+  "exportButton": {
+    "message": "Export",
+    "description": "Export button"
+  },
+  "importSiteBlacklist": {
+    "message": "Import site blacklists",
+    "description": "Import site blacklists checkbox"
+  },
+  "importRemoteList": {
+    "message": "Import remote blacklist list",
+    "description": "Import remote list checkbox"
+  },
+  "importSettings": {
+    "message": "Import settings",
+    "description": "Import settings checkbox"
+  },
+  "importButton": {
+    "message": "Import",
+    "description": "Import button"
+  },
+  "english": {
+    "message": "English",
+    "description": "English language option"
+  },
+  "chinese": {
+    "message": "中文",
+    "description": "Chinese language option"
+  },
+  "emptyList": {
+    "message": "No items in the list",
+    "description": "Message when list is empty"
+  },
+  "confirmDelete": {
+    "message": "Are you sure you want to delete this item?",
+    "description": "Confirmation message for deletion"
+  },
+  "blockSuccess": {
+    "message": "User added to blacklist",
+    "description": "Success message when blocking user"
+  },
+  "unblockSuccess": {
+    "message": "User removed from blacklist",
+    "description": "Success message when unblocking user"
+  },
+  "exportSiteWhitelist": {
+    "message": "Export site whitelists",
+    "description": "Export site whitelists checkbox"
+  },
+  "importSiteWhitelist": {
+    "message": "Import site whitelists",
+    "description": "Import site whitelists checkbox"
+  },
+  "remoteUnblockConfirm": {
+    "message": "This blacklist entry is from a remote file and cannot be unblocked locally. Would you like to add this user to the whitelist to force unblock?",
+    "description": "Remote blacklist unblock confirmation prompt"
+  },
+  "blockAllFollowers": {
+    "message": "Block All",
+    "description": "Block all followers button on followers page"
+  },
+  "whitelistUser": {
+    "message": "Whitelisted user",
+    "description": "Tooltip for whitelist icon"
+  },
+  "youtubeWhitelist": {
+    "message": "YouTube Whitelist",
+    "description": "YouTube whitelist section title"
+  },
+  "twitterWhitelist": {
+    "message": "Twitter Whitelist",
+    "description": "Twitter whitelist section title"
+  }
+}

@@ -1,0 +1,223 @@
+/**
+ * SNS Blacklist - 内容脚本样式
+ * 
+ * 用途说明：
+ * 这个CSS文件定义了内容脚本中使用的样式，包括：
+ * 1. 屏蔽按钮的样式
+ * 2. 被屏蔽内容的提示样式
+ * 3. 显示/隐藏按钮的样式
+ */
+
+/* ==================== 屏蔽按钮样式 ==================== */
+
+/**
+ * 屏蔽按钮基础样式
+ * 用途：用户名旁边的屏蔽/取消屏蔽按钮
+ */
+.sns-bl-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 20px !important;
+  height: 20px !important;
+  margin-left: 8px !important;
+  padding: 2px !important;
+  border: none !important;
+  border-radius: 4px !important;
+  background-color: transparent !important;
+  cursor: pointer !important;
+  vertical-align: middle !important;
+  transition: background-color 0.2s ease !important;
+  z-index: 9999 !important;
+}
+
+.sns-bl-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+.sns-bl-btn .material-icons {
+  font-size: 16px !important;
+  color: #666 !important;
+  line-height: 1 !important;
+}
+
+.sns-bl-btn:hover .material-icons {
+  color: #d32f2f !important;
+}
+
+/**
+ * 取消屏蔽按钮样式
+ * 用途：已在黑名单中的用户显示的取消屏蔽按钮
+ */
+.sns-bl-btn.unblock .material-icons {
+  color: #d32f2f !important;
+}
+
+.sns-bl-btn.unblock:hover .material-icons {
+  color: #388e3c !important;
+}
+
+/* ==================== 被屏蔽内容提示样式 ==================== */
+
+/**
+ * 被屏蔽内容容器
+ * 用途：包裹被屏蔽内容的提示区域
+ */
+.sns-bl-blocked {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 12px 16px !important;
+  margin: 8px 0 !important;
+  background-color: #f5f5f5 !important;
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 8px !important;
+  color: #666 !important;
+  font-size: 14px !important;
+  min-height: 40px !important;
+}
+
+/**
+ * 被屏蔽内容提示文字
+ * 用途：显示"内容已被屏蔽"的提示
+ */
+.sns-bl-blocked-text {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: #666 !important;
+  font-weight: 500 !important;
+}
+
+.sns-bl-blocked-text .material-icons {
+  font-size: 18px !important;
+  color: #999 !important;
+}
+
+/**
+ * 显示按钮
+ * 用途：点击后显示被屏蔽的内容
+ */
+.sns-bl-show-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin-left: 12px !important;
+  padding: 4px 12px !important;
+  border: 1px solid #1976d2 !important;
+  border-radius: 4px !important;
+  background-color: #fff !important;
+  color: #1976d2 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.sns-bl-show-btn:hover {
+  background-color: #1976d2 !important;
+  color: #fff !important;
+}
+
+.sns-bl-show-btn .material-icons {
+  font-size: 16px !important;
+}
+
+/**
+ * 隐藏按钮
+ * 用途：点击后重新隐藏已显示的内容
+ */
+.sns-bl-hide-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin-left: 12px !important;
+  padding: 4px 12px !important;
+  border: 1px solid #757575 !important;
+  border-radius: 4px !important;
+  background-color: #fff !important;
+  color: #757575 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.sns-bl-hide-btn:hover {
+  background-color: #757575 !important;
+  color: #fff !important;
+}
+
+.sns-bl-hide-btn .material-icons {
+  font-size: 16px !important;
+}
+
+/* ==================== 隐藏内容样式 ==================== */
+
+/**
+ * 完全隐藏的元素
+ * 用途：用于完全隐藏黑名单用户的帖子/评论
+ */
+.sns-bl-hidden {
+  display: none !important;
+}
+
+/**
+ * 被屏蔽内容的包装器
+ * 用途：包裹原始内容，用于显示/隐藏切换
+ */
+.sns-bl-content-wrapper {
+  display: none !important;
+}
+
+.sns-bl-content-wrapper.visible {
+  display: block !important;
+}
+
+/* ==================== 白名单图标样式 ==================== */
+
+/**
+ * 白名单图标
+ * 用途：显示在白名单用户旁边
+ */
+.sns-bl-whitelist-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  vertical-align: middle !important;
+}
+
+.sns-bl-whitelist-icon .material-icons {
+  color: #4caf50 !important;
+  font-size: 18px !important;
+}
+
+/* ==================== Material Icons 字体定义 ==================== */
+
+/**
+ * Material Icons 字体
+ * 用途：定义本地Material Icons字体
+ */
+@font-face {
+  font-family: 'Material Icons';
+  font-style: normal;
+  font-weight: 400;
+  src: url('chrome-extension://__MSG_@@extension_id__/fonts/MaterialIcons-Regular.woff2') format('woff2');
+}
+
+.material-icons {
+  font-family: 'Material Icons' !important;
+  font-weight: normal !important;
+  font-style: normal !important;
+  font-size: 24px !important;
+  line-height: 1 !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  display: inline-block !important;
+  white-space: nowrap !important;
+  word-wrap: normal !important;
+  direction: ltr !important;
+  -webkit-font-feature-settings: 'liga' !important;
+  -webkit-font-smoothing: antialiased !important;
+  font-feature-settings: 'liga' !important;
+}

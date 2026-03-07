@@ -1,0 +1,178 @@
+{
+  "extName": {
+    "message": "SNS Blacklist",
+    "description": "扩展名称"
+  },
+  "extDescription": {
+    "message": "将SNS上自己选择的用户添加到黑名单，黑名单中的用户在SNS上的发言将被隐藏。黑名单可以分享，可以共用。",
+    "description": "扩展描述"
+  },
+  "blockButtonTooltip": {
+    "message": "屏蔽此用户",
+    "description": "屏蔽按钮的提示"
+  },
+  "unblockButtonTooltip": {
+    "message": "取消屏蔽此用户",
+    "description": "取消屏蔽按钮的提示"
+  },
+  "contentBlocked": {
+    "message": "内容已被屏蔽",
+    "description": "内容被屏蔽时显示的消息"
+  },
+  "showButton": {
+    "message": "显示",
+    "description": "显示被屏蔽内容的按钮"
+  },
+  "hideButton": {
+    "message": "隐藏",
+    "description": "隐藏内容的按钮"
+  },
+  "optionsTitle": {
+    "message": "SNS Blacklist 选项",
+    "description": "选项页面标题"
+  },
+  "youtubeBlacklist": {
+    "message": "YouTube黑名单",
+    "description": "YouTube黑名单菜单项"
+  },
+  "twitterBlacklist": {
+    "message": "Twitter黑名单",
+    "description": "Twitter黑名单菜单项"
+  },
+  "bilibiliBlacklist": {
+    "message": "Bilibili黑名单",
+    "description": "Bilibili黑名单菜单项"
+  },
+  "weiboBlacklist": {
+    "message": "微博黑名单",
+    "description": "微博黑名单菜单项"
+  },
+  "remoteBlacklist": {
+    "message": "远程黑名单",
+    "description": "远程黑名单菜单项"
+  },
+  "language": {
+    "message": "语言",
+    "description": "语言菜单项"
+  },
+  "importExport": {
+    "message": "导入导出",
+    "description": "导入导出菜单项"
+  },
+  "username": {
+    "message": "用户名",
+    "description": "用户名列标题"
+  },
+  "userId": {
+    "message": "用户ID",
+    "description": "用户ID列标题"
+  },
+  "actions": {
+    "message": "操作",
+    "description": "操作列标题"
+  },
+  "delete": {
+    "message": "删除",
+    "description": "删除按钮文本"
+  },
+  "edit": {
+    "message": "修改",
+    "description": "修改按钮文本"
+  },
+  "add": {
+    "message": "添加",
+    "description": "添加按钮文本"
+  },
+  "remoteUrlPlaceholder": {
+    "message": "请输入远程JSON文件地址",
+    "description": "远程URL输入框占位符"
+  },
+  "invalidUrl": {
+    "message": "请填入远程JSON格式黑名单文件地址",
+    "description": "无效URL错误消息"
+  },
+  "exportSiteBlacklist": {
+    "message": "导出网站黑名单",
+    "description": "导出网站黑名单复选框"
+  },
+  "exportRemoteList": {
+    "message": "导出远程黑名单列表",
+    "description": "导出远程列表复选框"
+  },
+  "exportSettings": {
+    "message": "导出设置",
+    "description": "导出设置复选框"
+  },
+  "exportButton": {
+    "message": "导出",
+    "description": "导出按钮"
+  },
+  "importSiteBlacklist": {
+    "message": "导入网站黑名单",
+    "description": "导入网站黑名单复选框"
+  },
+  "importRemoteList": {
+    "message": "导入远程黑名单列表",
+    "description": "导入远程列表复选框"
+  },
+  "importSettings": {
+    "message": "导入设置",
+    "description": "导入设置复选框"
+  },
+  "importButton": {
+    "message": "导入",
+    "description": "导入按钮"
+  },
+  "english": {
+    "message": "English",
+    "description": "英文语言选项"
+  },
+  "chinese": {
+    "message": "中文",
+    "description": "中文语言选项"
+  },
+  "emptyList": {
+    "message": "列表为空",
+    "description": "列表为空时的消息"
+  },
+  "confirmDelete": {
+    "message": "确定要删除此项吗？",
+    "description": "删除确认消息"
+  },
+  "blockSuccess": {
+    "message": "用户已添加到黑名单",
+    "description": "屏蔽用户成功消息"
+  },
+  "unblockSuccess": {
+    "message": "用户已从黑名单移除",
+    "description": "取消屏蔽用户成功消息"
+  },
+  "exportSiteWhitelist": {
+    "message": "导出网站白名单",
+    "description": "导出网站白名单复选框"
+  },
+  "importSiteWhitelist": {
+    "message": "导入网站白名单",
+    "description": "导入网站白名单复选框"
+  },
+  "remoteUnblockConfirm": {
+    "message": "该黑名单来自于远程文件，不能在本地解除屏蔽。是否将该用户加入白名单，强行解封？",
+    "description": "远程黑名单解除屏蔽确认提示"
+  },
+  "blockAllFollowers": {
+    "message": "全部屏蔽",
+    "description": "Followers页面顶部全部屏蔽按钮"
+  },
+  "whitelistUser": {
+    "message": "白名单用户",
+    "description": "白名单图标的提示文字"
+  },
+  "youtubeWhitelist": {
+    "message": "YouTube白名单",
+    "description": "YouTube白名单区域标题"
+  },
+  "twitterWhitelist": {
+    "message": "Twitter白名单",
+    "description": "Twitter白名单区域标题"
+  }
+}
